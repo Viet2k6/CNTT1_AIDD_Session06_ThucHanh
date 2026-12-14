@@ -27,3 +27,10 @@
 - **Số quyết định đạt:** Lượt A **2 / 9**, Lượt B **9 / 9**.
 - **Quyết định agent không thể tự đoán:** Màu thương hiệu `#b3121b`, định dạng ngày `DD/MM/YYYY`, quy tắc hủy mềm bằng `status = 'cancelled'` (không xóa dòng) và bước xác nhận 2 lần trước khi hủy đều là quy ước nội bộ của nhóm trong `team-notes.md` — nếu không đưa vào `AGENTS.md` và `docs/design/` thì agent mặc định chọn màu xanh, dùng bảng `<table>` và xóa cứng `DELETE`.
 - **Dòng đã ghi trong `AGENTS.md` mà agent vẫn làm khác, và đã xử lý ra sao:** Sau khi rà soát kỹ từng dòng `AGENTS.md` (ngắn gọn, kiểm được trên web, kèm 2 ảnh mockup trong `docs/design/`), ở Lượt B cả 9/9 quyết định đều đạt ngay sau build và kiểm chứng API/SQLite, không cần sửa bổ sung thêm vòng nào.
+
+## Ảnh so sánh đặt cạnh nhau (Lượt A và Lượt B)
+
+| Màn hình | Lượt A (chưa có `AGENTS.md` và `docs/design/`) | Lượt B (có `AGENTS.md` và `docs/design/`) |
+|---|---|---|
+| **Phòng họp** | ![Lượt A - Phòng họp](evidence/luot-a-rooms.png) | ![Lượt B - Phòng họp](evidence/luot-b-rooms.png) |
+| **Lịch của tôi** | ![Lượt A - Lịch của tôi](evidence/luot-a-bookings.png) | ![Lượt B - Lịch của tôi](evidence/luot-b-bookings.png) |
